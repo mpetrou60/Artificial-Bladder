@@ -1,0 +1,1003 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2025.07.01 12:29:41 =~=~=~=~=~=~=~=~=~=~=~=
+Bladder Phantom Simulation
+productIdentifier: 117638401	serialNumber: 0x
+Scale detected!
+Begin test Mckibben...
+End test Mckibben...
+Begin test Urethra...
+End, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 560: Time: 7536, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 0.00, Analog Rate: 13 L/min, Water Flow: 0.03, aTemperature: 27.77, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 580: Time: 9008, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 0.00, Analog Rate: 12 L/min, Water Flow: 0.03, aTemperature: 27.77, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 600: Time: 8074, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 0.00, Analog Rate: 12 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 620: Time: 9546, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 0.00, Analog Rate: 12 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 640: Time: 8612, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 9.1, Air Flow: 0.00, Analog Rate: 12 L/min, Water Flow: 0.03, aTemperature: 27.78, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 660: Time: 10084, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 9.1, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 680: Time: 9150, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.2, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.74, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 700: Time: 10622, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 9.0, Air Flow: 1.11, Analog Rate: 387 L/minBladder Phantom Simulation
+productIdentifier: 117638401	serialNumber: 0x
+Scale detected!
+Begin test Mckibben...
+End test Mckibben...
+Begin test Urethra...
+End test Urethra...
+Raw reading: 85835
+Default offset: -11624
+New offset: -85835
+Detrusor Pressure: 0.00
+Simulation Begin
+Row: 0: Time: 3, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.6, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.70, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 1475, Vol_Calc (ml): 0.5
+Row: 20: Time: 1477, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.73, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 40: Time: 541, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 60: Time: 2015, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.10, Analog Rate: 384 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 80: Time: 1079, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.80, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 100: Time: 2553, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.79, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 120: Time: 1617, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.71, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 140: Time: 3091, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 160: Time: 2155, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.78, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 180: Time: 3629, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 200: Time: 2693, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 220: Time: 4167, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 240: Time: 3231, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 260: Time: 4705, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.82, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 280: Time: 3769, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 300: Time: 5243, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.80, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 320: Time: 4307, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 340: Time: 5781, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 360: Time: 4845, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 380: Time: 6319, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.31, aTemperature: 27.90, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 400: Time: 5383, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.09, aTemperature: 27.80, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 420: Time: 6857, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: -0.16, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 440: Time: 5922, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.06, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 460: Time: 7394, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.06, aTemperature: 27.74, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 480: Time: 6460, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 0.0, Air Flow: 1.10, Analog Rate: 384 L/min, Water Flow: -0.09, aTemperature: 27.74, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 500: Time: 7933, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.8, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.80, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 520: Time: 6997, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.8, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 540: Time: 8471, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 1.08, Analog Rate: 382 L/min, Water Flow: 0.03, aTemperature: 27.79, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 560: Time: 7535, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 580: Time: 9009, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.79, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 600: Time: 8073, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 1.10, Analog Rate: 384 L/min, Water Flow: 0.00, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 620: Time: 9547, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 640: Time: 8611, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 9.1, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 660: Time: 10085, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 9.1, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.87, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 680: Time: 9149, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.2, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 700: Time: 10623, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 9.0, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.80, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 720: Time: 9687, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 7.2, Air Flow: 1.12, Analog Rate: 388 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 740: Time: 11161, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.82, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 760: Time: 10225, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.09, Analog Rate: 383 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 780: Time: 11699, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.81, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 800: Time: 10763, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.86, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 820: Time: 12237, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.83, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 840: Time: 11301, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.79, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 860: Time: 12775, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.11, Analog Rate: 387 L/min, Water Flow: 0.03, aTemperature: 27.79, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 880: Time: 11839, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.13, Analog Rate: 390 L/min, Water Flow: 0.03, aTemperature: 27.84, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 900: Time: 13313, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.84, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 920: Time: 12377, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 6.7, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.80, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 940: Time: 13851, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.3, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 960: Time: 12915, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.3, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 980: Time: 14389, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.3, Air Flow: 1.11, Analog Rate: 386 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1000: Time: 13454, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 2.0, Air Flow: 1.10, Analog Rate: 385 L/min, Water Flow: 0.03, aTemperature: 27.79, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1020: Time: 14927, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 2.0, Air Flow: 1.13, Analog Rate: 389 L/min, Water Flow: 0.03, aTemperature: 27.86, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1040: Time: 13992, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 1.7, Air Flow: 1.13, Analog Rate: 389 L/min, Water Flow: 0.03, aTemperature: 27.87, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1060: Time: 15465, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.4, Air Flow: 1.13, Analog Rate: 389 L/min, Water Flow: 0.03, aTemperature: 27.91, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1080: Time: 14530, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.4, Air Flow: 1.13, Analog Rate: 390 L/min, Water Flow: 0.03, aTemperature: 27.86, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1100: Time: 16003, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.4, Air Flow: 1.14, Analog Rate: 392 L/min, Water Flow: 0.03, aTemperature: 27.75, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1120: Time: 15068, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 4.4, Air Flow: 1.18, Analog Rate: 398 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1140: Time: 16541, PMC_FR: 0.0, VOL_N: 0.0, SPN_P: 2.0, Air Flow: 1.18, Analog Rate: 397 L/min, Water Flow: 0.03, aTemperature: 27.89, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1160: Time: 15606, PMC_FR: 0.0, VOL_N: 0.9, SPN_P: 2.0, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 0.03, aTemperature: 27.85, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 538, Vol_Calc (ml): 0.0
+Row: 1180: Time: 17300, PMC_FR: 0.0, VOL_N: 2.0, SPN_P: 2.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 6.50, aTemperature: 26.51, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 755, Vol_Calc (ml): 0.0
+Row: 1200: Time: 16385, PMC_FR: 0.0, VOL_N: 3.0, SPN_P: 0.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 8.19, aTemperature: 26.08, aSignalingFlags: 32, Detrusor Pressure: 0.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1220: Time: 18079, PMC_FR: 0.0, VOL_N: 4.1, SPN_P: 2.0, Air Flow: 1.29, Analog Rate: 415 L/min, Water Flow: 9.81, aTemperature: 26.15, aSignalingFlags: 32, Detrusor Pressure: 1.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1240: Time: 17164, PMC_FR: 0.0, VOL_N: 5.2, SPN_P: 2.0, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 10.22, aTemperature: 26.10, aSignalingFlags: 32, Detrusor Pressure: 1.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1260: Time: 18858, PMC_FR: 0.0, VOL_N: 6.2, SPN_P: 2.0, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 6.06, aTemperature: 26.12, aSignalingFlags: 32, Detrusor Pressure: 1.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1280: Time: 17943, PMC_FR: 0.0, VOL_N: 7.2, SPN_P: 4.2, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 6.00, aTemperature: 26.03, aSignalingFlags: 32, Detrusor Pressure: 2.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1300: Time: 19637, PMC_FR: 0.0, VOL_N: 8.3, SPN_P: 4.2, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 8.19, aTemperature: 26.03, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1320: Time: 18722, PMC_FR: 0.0, VOL_N: 9.4, SPN_P: 4.2, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 3.00, aTemperature: 25.98, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1340: Time: 20416, PMC_FR: 0.0, VOL_N: 10.4, SPN_P: 4.2, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 17.84, aTemperature: 25.99, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1360: Time: 19501, PMC_FR: 0.0, VOL_N: 11.4, SPN_P: 1.9, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 10.63, aTemperature: 25.94, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1380: Time: 21195, PMC_FR: 0.0, VOL_N: 12.5, SPN_P: 4.4, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 7.84, aTemperature: 25.85, aSignalingFlags: 32, Detrusor Pressure: 2.00
+, PEL_FR: 0.0, pelvic: 4.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1400: Time: 20280, PMC_FR: 0.0, VOL_N: 13.6, SPN_P: 4.4, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.50, aTemperature: 25.81, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1420: Time: 21974, PMC_FR: 0.0, VOL_N: 14.6, SPN_P: 4.4, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.16, aTemperature: 25.71, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1440: Time: 21059, PMC_FR: 0.0, VOL_N: 15.6, SPN_P: 6.6, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.66, aTemperature: 25.69, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1460: Time: 22753, PMC_FR: 0.0, VOL_N: 16.7, SPN_P: 6.6, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.84, aTemperature: 25.55, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1480: Time: 21838, PMC_FR: 0.0, VOL_N: 17.8, SPN_P: 6.9, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.13, aTemperature: 25.53, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1500: Time: 23532, PMC_FR: 0.0, VOL_N: 18.8, SPN_P: 6.9, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.59, aTemperature: 25.42, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1520: Time: 22617, PMC_FR: 0.0, VOL_N: 19.9, SPN_P: 6.9, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 7.87, aTemperature: 25.41, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1540: Time: 24311, PMC_FR: 0.0, VOL_N: 20.9, SPN_P: 6.9, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.94, aTemperature: 25.29, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1560: Time: 23396, PMC_FR: 0.0, VOL_N: 22.0, SPN_P: 4.2, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.75, aTemperature: 25.32, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1580: Time: 25090, PMC_FR: 0.0, VOL_N: 23.0, SPN_P: 4.2, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 7.84, aTemperature: 25.27, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1600: Time: 24175, PMC_FR: 0.0, VOL_N: 24.0, SPN_P: 6.7, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.66, aTemperature: 25.28, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1620: Time: 25869, PMC_FR: 0.0, VOL_N: 25.1, SPN_P: 6.7, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 7.53, aTemperature: 25.27, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1640: Time: 24954, PMC_FR: 0.0, VOL_N: 26.1, SPN_P: 6.7, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.22, aTemperature: 25.21, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1660: Time: 26648, PMC_FR: 0.0, VOL_N: 27.2, SPN_P: 6.7, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 9.22, aTemperature: 25.17, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1680: Time: 25733, PMC_FR: 0.0, VOL_N: 28.3, SPN_P: 6.7, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 7.62, aTemperature: 25.17, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1700: Time: 27427, PMC_FR: 0.0, VOL_N: 29.3, SPN_P: 6.7, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.25, aTemperature: 25.16, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1720: Time: 26512, PMC_FR: 0.0, VOL_N: 30.4, SPN_P: 6.6, Air Flow: 1.27, Analog Rate: 413 L/min, Water Flow: 8.06, aTemperature: 25.19, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1740: Time: 28206, PMC_FR: 0.0, VOL_N: 31.4, SPN_P: 6.6, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.25, aTemperature: 25.14, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1760: Time: 27291, PMC_FR: 0.0, VOL_N: 32.5, SPN_P: 7.1, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 7.87, aTemperature: 25.18, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1780: Time: 28985, PMC_FR: 0.0, VOL_N: 33.5, SPN_P: 4.8, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 7.34, aTemperature: 25.09, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1800: Time: 28070, PMC_FR: 0.0, VOL_N: 34.5, SPN_P: 4.8, Air Flow: 1.32, Analog Rate: 420 L/min, Water Flow: 8.06, aTemperature: 25.17, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1820: Time: 29764, PMC_FR: 0.0, VOL_N: 35.6, SPN_P: 4.8, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.38, aTemperature: 25.07, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1840: Time: 28849, PMC_FR: 0.0, VOL_N: 36.7, SPN_P: 4.8, Air Flow: 1.28, Analog Rate: 414 L/min, Water Flow: 8.44, aTemperature: 25.09, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1860: Time: 30543, PMC_FR: 0.0, VOL_N: 37.7, SPN_P: 4.8, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.47, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1880: Time: 29628, PMC_FR: 0.0, VOL_N: 38.7, SPN_P: 2.3, Air Flow: 1.32, Analog Rate: 420 L/min, Water Flow: 7.75, aTemperature: 25.10, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1900: Time: 31322, PMC_FR: 0.0, VOL_N: 39.8, SPN_P: 2.3, Air Flow: 1.30, Analog Rate: 418 L/min, Water Flow: 8.88, aTemperature: 25.07, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1920: Time: 30407, PMC_FR: 0.0, VOL_N: 40.8, SPN_P: 2.3, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 8.72, aTemperature: 25.06, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1940: Time: 32101, PMC_FR: 0.0, VOL_N: 41.9, SPN_P: 0.9, Air Flow: 1.32, Analog Rate: 421 L/min, Water Flow: 8.16, aTemperature: 25.05, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1960: Time: 31186, PMC_FR: 0.0, VOL_N: 43.0, SPN_P: 2.3, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 7.34, aTemperature: 25.08, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 1980: Time: 32880, PMC_FR: 0.0, VOL_N: 44.0, SPN_P: 2.0, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 7.56, aTemperature: 25.08, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2000: Time: 31965, PMC_FR: 0.0, VOL_N: 45.0, SPN_P: 2.0, Air Flow: 1.30, Analog Rate: 418 L/min, Water Flow: 8.59, aTemperature: 25.08, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2020: Time: 33659, PMC_FR: 0.0, VOL_N: 46.1, SPN_P: 2.0, Air Flow: 1.29, Analog Rate: 415 L/min, Water Flow: 8.50, aTemperature: 25.06, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2040: Time: 32744, PMC_FR: 0.0, VOL_N: 47.2, SPN_P: 2.0, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.16, aTemperature: 25.05, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2060: Time: 34438, PMC_FR: 0.0, VOL_N: 48.2, SPN_P: 4.4, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 7.56, aTemperature: 25.07, aSignalingFlags: 32, Detrusor Pressure: 3.00
+, PEL_FR: 0.0, pelvic: 4.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2080: Time: 33523, PMC_FR: 0.0, VOL_N: 49.2, SPN_P: 4.4, Air Flow: 1.27, Analog Rate: 413 L/min, Water Flow: 7.81, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2100: Time: 35217, PMC_FR: 0.0, VOL_N: 50.3, SPN_P: 1.9, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.66, aTemperature: 25.03, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2120: Time: 34302, PMC_FR: 0.0, VOL_N: 51.3, SPN_P: 3.9, Air Flow: 1.27, Analog Rate: 413 L/min, Water Flow: 9.03, aTemperature: 25.02, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2140: Time: 35996, PMC_FR: 0.0, VOL_N: 52.4, SPN_P: 3.9, Air Flow: 1.33, Analog Rate: 422 L/min, Water Flow: 8.50, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2160: Time: 35081, PMC_FR: 0.0, VOL_N: 53.5, SPN_P: 3.9, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 7.78, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2180: Time: 36775, PMC_FR: 0.0, VOL_N: 54.5, SPN_P: 3.9, Air Flow: 1.28, Analog Rate: 414 L/min, Water Flow: 7.41, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2200: Time: 35860, PMC_FR: 0.0, VOL_N: 55.5, SPN_P: 6.2, Air Flow: 1.30, Analog Rate: 418 L/min, Water Flow: 8.09, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2220: Time: 37554, PMC_FR: 0.0, VOL_N: 56.6, SPN_P: 4.1, Air Flow: 1.27, Analog Rate: 413 L/min, Water Flow: 8.47, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2240: Time: 36639, PMC_FR: 0.0, VOL_N: 57.7, SPN_P: 4.1, Air Flow: 1.28, Analog Rate: 414 L/min, Water Flow: 8.66, aTemperature: 25.04, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2260: Time: 38333, PMC_FR: 0.0, VOL_N: 58.7, SPN_P: 3.6, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 8.22, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2280: Time: 37418, PMC_FR: 0.0, VOL_N: 59.7, SPN_P: 3.6, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 7.69, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2300: Time: 39112, PMC_FR: 0.0, VOL_N: 60.8, SPN_P: 6.2, Air Flow: 1.29, Analog Rate: 415 L/min, Water Flow: 7.56, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2320: Time: 38197, PMC_FR: 0.0, VOL_N: 61.8, SPN_P: 6.2, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.72, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 4.00
+, PEL_FR: 0.0, pelvic: 6.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2340: Time: 39891, PMC_FR: 0.0, VOL_N: 62.9, SPN_P: 6.2, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.25, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2360: Time: 38976, PMC_FR: 0.0, VOL_N: 64.0, SPN_P: 6.2, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.47, aTemperature: 25.07, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2380: Time: 40670, PMC_FR: 0.0, VOL_N: 65.0, SPN_P: 6.2, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.84, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2400: Time: 39755, PMC_FR: 0.0, VOL_N: 66.1, SPN_P: 8.3, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.75, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2420: Time: 41449, PMC_FR: 0.0, VOL_N: 67.1, SPN_P: 8.4, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.56, aTemperature: 25.05, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2440: Time: 40534, PMC_FR: 0.0, VOL_N: 68.2, SPN_P: 9.5, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 7.59, aTemperature: 25.00, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2460: Time: 42228, PMC_FR: 0.0, VOL_N: 69.2, SPN_P: 8.6, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.84, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 5.00
+, PEL_FR: 0.0, pelvic: 8.4, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2480: Time: 41313, PMC_FR: 0.0, VOL_N: 70.2, SPN_P: 8.8, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.41, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 6.00
+, PEL_FR: 0.0, pelvic: 10.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2500: Time: 43007, PMC_FR: 0.0, VOL_N: 71.3, SPN_P: 10.7, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.78, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 6.00
+, PEL_FR: 0.0, pelvic: 10.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2520: Time: 42092, PMC_FR: 0.0, VOL_N: 72.3, SPN_P: 11.0, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 7.87, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 7.00
+, PEL_FR: 0.0, pelvic: 11.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2540: Time: 43786, PMC_FR: 0.0, VOL_N: 73.4, SPN_P: 11.1, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.72, aTemperature: 25.00, aSignalingFlags: 32, Detrusor Pressure: 7.00
+, PEL_FR: 0.0, pelvic: 11.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2560: Time: 42871, PMC_FR: 0.0, VOL_N: 74.4, SPN_P: 11.1, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.25, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 7.00
+, PEL_FR: 0.0, pelvic: 11.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2580: Time: 44565, PMC_FR: 0.0, VOL_N: 75.5, SPN_P: 12.3, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.88, aTemperature: 25.02, aSignalingFlags: 32, Detrusor Pressure: 7.00
+, PEL_FR: 0.0, pelvic: 11.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2600: Time: 43650, PMC_FR: 0.0, VOL_N: 76.6, SPN_P: 12.7, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.16, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 7.00
+, PEL_FR: 0.0, pelvic: 11.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2620: Time: 45344, PMC_FR: 0.0, VOL_N: 77.6, SPN_P: 11.8, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 7.22, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 8.00
+, PEL_FR: 0.0, pelvic: 13.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2640: Time: 44429, PMC_FR: 0.0, VOL_N: 78.7, SPN_P: 11.9, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.16, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 8.00
+, PEL_FR: 0.0, pelvic: 13.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2660: Time: 46123, PMC_FR: 0.0, VOL_N: 79.7, SPN_P: 12.1, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.16, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 8.00
+, PEL_FR: 0.0, pelvic: 13.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2680: Time: 45208, PMC_FR: 0.0, VOL_N: 80.7, SPN_P: 13.4, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.59, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 8.00
+, PEL_FR: 0.0, pelvic: 13.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2700: Time: 46902, PMC_FR: 0.0, VOL_N: 81.8, SPN_P: 12.4, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.03, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 8.00
+, PEL_FR: 0.0, pelvic: 13.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2720: Time: 45987, PMC_FR: 0.0, VOL_N: 82.8, SPN_P: 13.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.22, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 8.00
+, PEL_FR: 0.0, pelvic: 13.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2740: Time: 47681, PMC_FR: 0.0, VOL_N: 83.9, SPN_P: 13.9, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 7.72, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 9.00
+, PEL_FR: 0.0, pelvic: 14.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2760: Time: 46766, PMC_FR: 0.0, VOL_N: 84.9, SPN_P: 14.5, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 8.44, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 9.00
+, PEL_FR: 0.0, pelvic: 14.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2780: Time: 48460, PMC_FR: 0.0, VOL_N: 86.0, SPN_P: 14.6, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.00, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 9.00
+, PEL_FR: 0.0, pelvic: 14.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2800: Time: 47545, PMC_FR: 0.0, VOL_N: 87.1, SPN_P: 14.4, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.12, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2820: Time: 49239, PMC_FR: 0.0, VOL_N: 88.1, SPN_P: 14.9, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.94, aTemperature: 25.00, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2840: Time: 48324, PMC_FR: 0.0, VOL_N: 89.2, SPN_P: 15.1, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.59, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2860: Time: 50018, PMC_FR: 0.0, VOL_N: 90.2, SPN_P: 15.3, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.59, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2880: Time: 49103, PMC_FR: 0.0, VOL_N: 91.2, SPN_P: 15.1, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.34, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2900: Time: 50797, PMC_FR: 0.0, VOL_N: 92.3, SPN_P: 15.6, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.34, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2920: Time: 49882, PMC_FR: 0.0, VOL_N: 93.3, SPN_P: 15.7, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.38, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2940: Time: 51576, PMC_FR: 0.0, VOL_N: 94.4, SPN_P: 15.9, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.56, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2960: Time: 50661, PMC_FR: 0.0, VOL_N: 95.4, SPN_P: 16.0, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 7.47, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 2980: Time: 52355, PMC_FR: 0.0, VOL_N: 96.5, SPN_P: 15.7, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 8.25, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3000: Time: 51440, PMC_FR: 0.0, VOL_N: 97.6, SPN_P: 16.4, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 8.91, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3020: Time: 53134, PMC_FR: 0.0, VOL_N: 98.6, SPN_P: 16.5, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 7.94, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3040: Time: 52219, PMC_FR: 0.0, VOL_N: 99.7, SPN_P: 16.4, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 7.59, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3060: Time: 53913, PMC_FR: 0.0, VOL_N: 100.7, SPN_P: 16.8, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.34, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3080: Time: 52998, PMC_FR: 0.0, VOL_N: 101.7, SPN_P: 17.0, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.91, aTemperature: 25.00, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3100: Time: 54692, PMC_FR: 0.0, VOL_N: 102.8, SPN_P: 17.0, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.72, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3120: Time: 53777, PMC_FR: 0.0, VOL_N: 103.8, SPN_P: 17.0, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.44, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3140: Time: 55471, PMC_FR: 0.0, VOL_N: 104.9, SPN_P: 17.0, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 8.22, aTemperature: 25.05, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3160: Time: 54556, PMC_FR: 0.0, VOL_N: 105.9, SPN_P: 16.3, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 8.63, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3180: Time: 56250, PMC_FR: 0.0, VOL_N: 107.0, SPN_P: 17.4, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 7.47, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3200: Time: 55335, PMC_FR: 0.0, VOL_N: 108.1, SPN_P: 17.5, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.25, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3220: Time: 57029, PMC_FR: 0.0, VOL_N: 109.1, SPN_P: 17.7, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.03, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3240: Time: 56114, PMC_FR: 0.0, VOL_N: 110.2, SPN_P: 17.8, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.13, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3260: Time: 57808, PMC_FR: 0.0, VOL_N: 111.2, SPN_P: 18.1, Air Flow: 1.19, Analog Rate: 399 L/min, Water Flow: 7.00, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3280: Time: 56893, PMC_FR: 0.0, VOL_N: 112.2, SPN_P: 17.9, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 7.28, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3300: Time: 58587, PMC_FR: 0.0, VOL_N: 113.3, SPN_P: 17.3, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.16, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3320: Time: 57672, PMC_FR: 0.0, VOL_N: 114.3, SPN_P: 18.2, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.19, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3340: Time: 59366, PMC_FR: 0.0, VOL_N: 115.4, SPN_P: 17.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.19, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3360: Time: 58451, PMC_FR: 0.0, VOL_N: 116.4, SPN_P: 17.8, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.16, aTemperature: 25.04, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3380: Time: 60145, PMC_FR: 0.0, VOL_N: 117.5, SPN_P: 18.4, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 8.41, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3400: Time: 59230, PMC_FR: 0.0, VOL_N: 118.6, SPN_P: 17.4, Air Flow: 1.18, Analog Rate: 398 L/min, Water Flow: 8.56, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3420: Time: 60924, PMC_FR: 0.0, VOL_N: 119.6, SPN_P: 16.6, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.56, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3440: Time: 60009, PMC_FR: 0.0, VOL_N: 120.7, SPN_P: 18.2, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 7.03, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3460: Time: 61703, PMC_FR: 0.0, VOL_N: 121.7, SPN_P: 17.2, Air Flow: 1.18, Analog Rate: 398 L/min, Water Flow: 7.50, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3480: Time: 60788, PMC_FR: 0.0, VOL_N: 122.7, SPN_P: 19.3, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.13, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3500: Time: 62482, PMC_FR: 0.0, VOL_N: 123.8, SPN_P: 18.1, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.41, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3520: Time: 61567, PMC_FR: 0.0, VOL_N: 124.8, SPN_P: 16.7, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.41, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3540: Time: 63261, PMC_FR: 0.0, VOL_N: 125.9, SPN_P: 18.0, Air Flow: 1.29, Analog Rate: 415 L/min, Water Flow: 7.28, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3560: Time: 62346, PMC_FR: 0.0, VOL_N: 126.9, SPN_P: 17.9, Air Flow: 1.19, Analog Rate: 399 L/min, Water Flow: 7.44, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3580: Time: 64040, PMC_FR: 0.0, VOL_N: 128.0, SPN_P: 18.9, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.19, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3600: Time: 63125, PMC_FR: 0.0, VOL_N: 129.1, SPN_P: 18.7, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.28, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3620: Time: 64819, PMC_FR: 0.0, VOL_N: 130.1, SPN_P: 19.0, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.84, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3640: Time: 63904, PMC_FR: 0.0, VOL_N: 131.1, SPN_P: 17.5, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 7.37, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3660: Time: 65598, PMC_FR: 0.0, VOL_N: 132.2, SPN_P: 18.6, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 6.94, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3680: Time: 64683, PMC_FR: 0.0, VOL_N: 133.3, SPN_P: 16.7, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.00, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3700: Time: 66377, PMC_FR: 0.0, VOL_N: 134.3, SPN_P: 17.2, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 7.69, aTemperature: 25.00, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3720: Time: 65462, PMC_FR: 0.0, VOL_N: 135.4, SPN_P: 17.2, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.47, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3740: Time: 67156, PMC_FR: 0.0, VOL_N: 136.4, SPN_P: 17.0, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 8.94, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3760: Time: 66241, PMC_FR: 0.0, VOL_N: 137.4, SPN_P: 19.3, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.47, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3780: Time: 67935, PMC_FR: 0.0, VOL_N: 138.5, SPN_P: 17.4, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.47, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3800: Time: 67020, PMC_FR: 0.0, VOL_N: 139.6, SPN_P: 18.9, Air Flow: 1.30, Analog Rate: 418 L/min, Water Flow: 7.44, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3820: Time: 68714, PMC_FR: 0.0, VOL_N: 140.6, SPN_P: 18.4, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.25, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3840: Time: 67799, PMC_FR: 0.0, VOL_N: 141.6, SPN_P: 20.6, Air Flow: 1.18, Analog Rate: 398 L/min, Water Flow: 8.63, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3860: Time: 69493, PMC_FR: 0.0, VOL_N: 142.7, SPN_P: 18.3, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.44, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3880: Time: 68578, PMC_FR: 0.0, VOL_N: 143.8, SPN_P: 19.8, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 7.50, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3900: Time: 70272, PMC_FR: 0.0, VOL_N: 144.8, SPN_P: 18.6, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 6.69, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3920: Time: 69357, PMC_FR: 0.0, VOL_N: 145.9, SPN_P: 20.0, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 7.50, aTemperature: 25.01, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3940: Time: 71051, PMC_FR: 0.0, VOL_N: 146.9, SPN_P: 18.4, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.31, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3960: Time: 70136, PMC_FR: 0.0, VOL_N: 147.9, SPN_P: 20.3, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 8.91, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 3980: Time: 71830, PMC_FR: 0.0, VOL_N: 149.0, SPN_P: 18.7, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.78, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4000: Time: 70915, PMC_FR: 0.0, VOL_N: 150.1, SPN_P: 20.0, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.75, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4020: Time: 72609, PMC_FR: 0.0, VOL_N: 151.1, SPN_P: 19.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 6.97, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4040: Time: 71694, PMC_FR: 0.0, VOL_N: 152.1, SPN_P: 20.2, Air Flow: 1.19, Analog Rate: 399 L/min, Water Flow: 7.53, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4060: Time: 73388, PMC_FR: 0.0, VOL_N: 153.2, SPN_P: 19.4, Air Flow: 1.29, Analog Rate: 415 L/min, Water Flow: 7.81, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4080: Time: 72473, PMC_FR: 0.0, VOL_N: 154.3, SPN_P: 19.6, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.22, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4100: Time: 74167, PMC_FR: 0.0, VOL_N: 155.3, SPN_P: 19.6, Air Flow: 1.19, Analog Rate: 399 L/min, Water Flow: 8.41, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4120: Time: 73252, PMC_FR: 0.0, VOL_N: 156.4, SPN_P: 20.1, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.84, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4140: Time: 74946, PMC_FR: 0.0, VOL_N: 157.4, SPN_P: 20.1, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 8.81, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4160: Time: 74031, PMC_FR: 0.0, VOL_N: 158.4, SPN_P: 21.0, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.91, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4180: Time: 75725, PMC_FR: 0.0, VOL_N: 159.5, SPN_P: 22.7, Air Flow: 1.28, Analog Rate: 414 L/min, Water Flow: 7.44, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4200: Time: 74810, PMC_FR: 0.0, VOL_N: 160.6, SPN_P: 21.1, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.19, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4220: Time: 76504, PMC_FR: 0.0, VOL_N: 161.6, SPN_P: 23.4, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.28, aTemperature: 24.86, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4240: Time: 75589, PMC_FR: 0.0, VOL_N: 162.6, SPN_P: 22.1, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 8.28, aTemperature: 24.86, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4260: Time: 77283, PMC_FR: 0.0, VOL_N: 163.7, SPN_P: 21.4, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.63, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4280: Time: 76368, PMC_FR: 0.0, VOL_N: 164.8, SPN_P: 21.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.69, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4300: Time: 78062, PMC_FR: 0.0, VOL_N: 165.8, SPN_P: 23.4, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.69, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4320: Time: 77147, PMC_FR: 0.0, VOL_N: 166.9, SPN_P: 21.3, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.56, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4340: Time: 78841, PMC_FR: 0.0, VOL_N: 167.9, SPN_P: 21.7, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.03, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4360: Time: 77926, PMC_FR: 0.0, VOL_N: 168.9, SPN_P: 21.4, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 7.50, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4380: Time: 79620, PMC_FR: 0.0, VOL_N: 170.0, SPN_P: 21.5, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 7.19, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4400: Time: 78705, PMC_FR: 0.0, VOL_N: 171.1, SPN_P: 23.3, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.19, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4420: Time: 80399, PMC_FR: 0.0, VOL_N: 172.1, SPN_P: 21.7, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.09, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4440: Time: 79484, PMC_FR: 0.0, VOL_N: 173.1, SPN_P: 23.0, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.38, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4460: Time: 81178, PMC_FR: 0.0, VOL_N: 174.2, SPN_P: 21.6, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.81, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4480: Time: 80263, PMC_FR: 0.0, VOL_N: 175.3, SPN_P: 22.1, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 9.03, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4500: Time: 81957, PMC_FR: 0.0, VOL_N: 176.3, SPN_P: 21.6, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 9.00, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4520: Time: 81042, PMC_FR: 0.0, VOL_N: 177.4, SPN_P: 23.6, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.25, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4540: Time: 82736, PMC_FR: 0.0, VOL_N: 178.4, SPN_P: 22.0, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.19, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4560: Time: 81821, PMC_FR: 0.0, VOL_N: 179.4, SPN_P: 23.6, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.47, aTemperature: 24.88, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4580: Time: 83515, PMC_FR: 0.0, VOL_N: 180.5, SPN_P: 22.7, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 7.34, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4600: Time: 82600, PMC_FR: 0.0, VOL_N: 181.6, SPN_P: 23.9, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.16, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4620: Time: 84294, PMC_FR: 0.0, VOL_N: 182.6, SPN_P: 22.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.81, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4640: Time: 83379, PMC_FR: 0.0, VOL_N: 183.6, SPN_P: 24.5, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.44, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4660: Time: 85073, PMC_FR: 0.0, VOL_N: 184.7, SPN_P: 23.1, Air Flow: 1.19, Analog Rate: 399 L/min, Water Flow: 8.94, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4680: Time: 84158, PMC_FR: 0.0, VOL_N: 185.8, SPN_P: 23.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.88, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4700: Time: 85852, PMC_FR: 0.0, VOL_N: 186.8, SPN_P: 25.0, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 9.13, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4720: Time: 84937, PMC_FR: 0.0, VOL_N: 187.9, SPN_P: 22.7, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.41, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4740: Time: 86631, PMC_FR: 0.0, VOL_N: 188.9, SPN_P: 25.2, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 7.84, aTemperature: 24.86, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4760: Time: 85716, PMC_FR: 0.0, VOL_N: 189.9, SPN_P: 22.2, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.37, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4780: Time: 87410, PMC_FR: 0.0, VOL_N: 191.0, SPN_P: 26.2, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.16, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4800: Time: 86495, PMC_FR: 0.0, VOL_N: 192.1, SPN_P: 22.2, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.03, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4820: Time: 88189, PMC_FR: 0.0, VOL_N: 193.1, SPN_P: 23.2, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 8.47, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4840: Time: 87274, PMC_FR: 0.0, VOL_N: 194.1, SPN_P: 23.3, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.97, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4860: Time: 88968, PMC_FR: 0.0, VOL_N: 195.2, SPN_P: 23.8, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 9.16, aTemperature: 24.83, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4880: Time: 88053, PMC_FR: 0.0, VOL_N: 196.3, SPN_P: 23.5, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 7.62, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4900: Time: 89747, PMC_FR: 0.0, VOL_N: 197.3, SPN_P: 22.3, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.03, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4920: Time: 88832, PMC_FR: 0.0, VOL_N: 198.4, SPN_P: 24.1, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 7.34, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4940: Time: 90526, PMC_FR: 0.0, VOL_N: 199.4, SPN_P: 22.6, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.00, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4960: Time: 89611, PMC_FR: 0.0, VOL_N: 200.5, SPN_P: 24.2, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.44, aTemperature: 24.99, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 4980: Time: 91307, PMC_FR: 0.0, VOL_N: 201.5, SPN_P: 23.0, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.88, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 781, Vol_Calc (ml): 0.0
+Row: 5000: Time: 90390, PMC_FR: 0.0, VOL_N: 202.6, SPN_P: 24.8, Air Flow: 1.29, Analog Rate: 416 L/min, Water Flow: 7.97, aTemperature: 24.88, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5020: Time: 92086, PMC_FR: 0.0, VOL_N: 203.6, SPN_P: 23.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.06, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5040: Time: 91169, PMC_FR: 0.0, VOL_N: 204.7, SPN_P: 25.6, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.78, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5060: Time: 92865, PMC_FR: 0.0, VOL_N: 205.7, SPN_P: 24.1, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.69, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5080: Time: 91948, PMC_FR: 0.0, VOL_N: 206.8, SPN_P: 25.8, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 8.50, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5100: Time: 93644, PMC_FR: 0.0, VOL_N: 207.8, SPN_P: 26.7, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.66, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5120: Time: 92727, PMC_FR: 0.0, VOL_N: 208.9, SPN_P: 26.5, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 6.78, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5140: Time: 94423, PMC_FR: 0.0, VOL_N: 209.9, SPN_P: 24.4, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.59, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5160: Time: 93506, PMC_FR: 0.0, VOL_N: 211.0, SPN_P: 25.7, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 8.44, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5180: Time: 95202, PMC_FR: 0.0, VOL_N: 212.0, SPN_P: 24.6, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.41, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5200: Time: 94285, PMC_FR: 0.0, VOL_N: 213.1, SPN_P: 24.3, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.94, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5220: Time: 95981, PMC_FR: 0.0, VOL_N: 214.1, SPN_P: 25.0, Air Flow: 1.32, Analog Rate: 420 L/min, Water Flow: 8.78, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5240: Time: 95064, PMC_FR: 0.0, VOL_N: 215.2, SPN_P: 23.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.03, aTemperature: 24.87, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5260: Time: 96760, PMC_FR: 0.0, VOL_N: 216.2, SPN_P: 25.0, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.28, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5280: Time: 95843, PMC_FR: 0.0, VOL_N: 217.3, SPN_P: 24.1, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.22, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5300: Time: 97539, PMC_FR: 0.0, VOL_N: 218.3, SPN_P: 26.7, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 6.87, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5320: Time: 96622, PMC_FR: 0.0, VOL_N: 219.4, SPN_P: 28.3, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.44, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5340: Time: 98318, PMC_FR: 0.0, VOL_N: 220.4, SPN_P: 23.8, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 8.13, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5360: Time: 97401, PMC_FR: 0.0, VOL_N: 221.5, SPN_P: 28.3, Air Flow: 1.30, Analog Rate: 417 L/min, Water Flow: 8.59, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 21.00
+, PEL_FR: 0.0, pelvic: 30.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5380: Time: 99097, PMC_FR: 0.0, VOL_N: 222.5, SPN_P: 26.2, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 9.09, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5400: Time: 98180, PMC_FR: 0.0, VOL_N: 223.6, SPN_P: 28.3, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.34, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5420: Time: 99876, PMC_FR: 0.0, VOL_N: 224.6, SPN_P: 27.4, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.50, aTemperature: 24.84, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5440: Time: 98959, PMC_FR: 0.0, VOL_N: 225.7, SPN_P: 28.3, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 7.16, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5460: Time: 100655, PMC_FR: 0.0, VOL_N: 226.7, SPN_P: 28.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.12, aTemperature: 24.83, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5480: Time: 99738, PMC_FR: 0.0, VOL_N: 227.8, SPN_P: 27.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.97, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5500: Time: 101434, PMC_FR: 0.0, VOL_N: 228.8, SPN_P: 28.7, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.63, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5520: Time: 100517, PMC_FR: 0.0, VOL_N: 229.9, SPN_P: 28.6, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 9.16, aTemperature: 24.83, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5540: Time: 102213, PMC_FR: 0.0, VOL_N: 230.9, SPN_P: 28.7, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.88, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5560: Time: 101296, PMC_FR: 0.0, VOL_N: 232.0, SPN_P: 28.7, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.28, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5580: Time: 102992, PMC_FR: 0.0, VOL_N: 233.0, SPN_P: 28.7, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.78, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5600: Time: 102075, PMC_FR: 0.0, VOL_N: 234.1, SPN_P: 26.5, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 7.31, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5620: Time: 103771, PMC_FR: 0.0, VOL_N: 235.1, SPN_P: 27.6, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 7.50, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 22.00
+, PEL_FR: 0.0, pelvic: 31.9, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5640: Time: 102854, PMC_FR: 0.0, VOL_N: 236.2, SPN_P: 29.4, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.94, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5660: Time: 104550, PMC_FR: 0.0, VOL_N: 237.2, SPN_P: 29.0, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.50, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5680: Time: 103633, PMC_FR: 0.0, VOL_N: 238.3, SPN_P: 29.5, Air Flow: 1.27, Analog Rate: 412 L/min, Water Flow: 8.91, aTemperature: 24.88, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5700: Time: 105329, PMC_FR: 0.0, VOL_N: 239.3, SPN_P: 29.0, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.41, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5720: Time: 104412, PMC_FR: 0.0, VOL_N: 240.4, SPN_P: 29.7, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 7.59, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5740: Time: 106108, PMC_FR: 0.0, VOL_N: 241.4, SPN_P: 30.0, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.06, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5760: Time: 105191, PMC_FR: 0.0, VOL_N: 242.5, SPN_P: 29.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.44, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5780: Time: 106887, PMC_FR: 0.0, VOL_N: 243.5, SPN_P: 29.9, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.41, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5800: Time: 105970, PMC_FR: 0.0, VOL_N: 244.6, SPN_P: 29.1, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 8.56, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5820: Time: 107666, PMC_FR: 0.0, VOL_N: 245.6, SPN_P: 30.0, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 8.56, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5840: Time: 106749, PMC_FR: 0.0, VOL_N: 246.7, SPN_P: 32.0, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.19, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5860: Time: 108445, PMC_FR: 0.0, VOL_N: 247.7, SPN_P: 29.6, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.16, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5880: Time: 107528, PMC_FR: 0.0, VOL_N: 248.8, SPN_P: 30.1, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.12, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5900: Time: 109224, PMC_FR: 0.0, VOL_N: 249.8, SPN_P: 29.3, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.44, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5920: Time: 108307, PMC_FR: 0.0, VOL_N: 250.9, SPN_P: 30.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.59, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5940: Time: 110003, PMC_FR: 0.0, VOL_N: 251.9, SPN_P: 30.9, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.75, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5960: Time: 109086, PMC_FR: 0.0, VOL_N: 253.0, SPN_P: 30.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 8.78, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 5980: Time: 110782, PMC_FR: 0.0, VOL_N: 254.0, SPN_P: 31.8, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.41, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6000: Time: 109865, PMC_FR: 0.0, VOL_N: 255.1, SPN_P: 30.3, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.56, aTemperature: 24.83, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6020: Time: 111561, PMC_FR: 0.0, VOL_N: 256.1, SPN_P: 31.7, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 7.00, aTemperature: 24.86, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6040: Time: 110644, PMC_FR: 0.0, VOL_N: 257.2, SPN_P: 29.9, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.25, aTemperature: 24.87, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6060: Time: 112340, PMC_FR: 0.0, VOL_N: 258.2, SPN_P: 32.5, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.69, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6080: Time: 111423, PMC_FR: 0.0, VOL_N: 259.3, SPN_P: 29.7, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.09, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6100: Time: 113119, PMC_FR: 0.0, VOL_N: 260.3, SPN_P: 32.9, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.34, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6120: Time: 112202, PMC_FR: 0.0, VOL_N: 261.4, SPN_P: 31.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 9.16, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6140: Time: 113898, PMC_FR: 0.0, VOL_N: 262.4, SPN_P: 32.6, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.88, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6160: Time: 112981, PMC_FR: 0.0, VOL_N: 263.5, SPN_P: 31.2, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 8.88, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 30.00
+, PEL_FR: 0.0, pelvic: 44.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6180: Time: 114677, PMC_FR: 0.0, VOL_N: 264.5, SPN_P: 31.8, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.75, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6200: Time: 113760, PMC_FR: 0.0, VOL_N: 265.6, SPN_P: 31.3, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 7.37, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6220: Time: 115456, PMC_FR: 0.0, VOL_N: 266.6, SPN_P: 31.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.12, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6240: Time: 114539, PMC_FR: 0.0, VOL_N: 267.7, SPN_P: 30.9, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 7.28, aTemperature: 24.98, aSignalingFlags: 32, Detrusor Pressure: 27.00
+, PEL_FR: 0.0, pelvic: 39.2, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6260: Time: 116235, PMC_FR: 0.0, VOL_N: 268.7, SPN_P: 32.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.41, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6280: Time: 115318, PMC_FR: 0.0, VOL_N: 269.8, SPN_P: 30.1, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 7.59, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6300: Time: 117014, PMC_FR: 0.0, VOL_N: 270.8, SPN_P: 32.6, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.75, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6320: Time: 116097, PMC_FR: 0.0, VOL_N: 271.9, SPN_P: 30.4, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 8.44, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6340: Time: 117793, PMC_FR: 0.0, VOL_N: 272.9, SPN_P: 33.2, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.56, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6360: Time: 116876, PMC_FR: 0.0, VOL_N: 274.0, SPN_P: 31.9, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.84, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 26.00
+, PEL_FR: 0.0, pelvic: 37.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6380: Time: 118572, PMC_FR: 0.0, VOL_N: 275.0, SPN_P: 33.7, Air Flow: 1.20, Analog Rate: 401 L/min, Water Flow: 9.19, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6400: Time: 117655, PMC_FR: 0.0, VOL_N: 276.1, SPN_P: 33.8, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 8.84, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6420: Time: 119351, PMC_FR: 0.0, VOL_N: 277.1, SPN_P: 34.4, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 8.88, aTemperature: 24.87, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6440: Time: 118434, PMC_FR: 0.0, VOL_N: 278.2, SPN_P: 33.9, Air Flow: 1.26, Analog Rate: 411 L/min, Water Flow: 8.88, aTemperature: 24.88, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6460: Time: 120130, PMC_FR: 0.0, VOL_N: 279.2, SPN_P: 33.7, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.19, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6480: Time: 119213, PMC_FR: 0.0, VOL_N: 280.3, SPN_P: 34.1, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.50, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6500: Time: 120909, PMC_FR: 0.0, VOL_N: 281.3, SPN_P: 33.7, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.91, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6520: Time: 119992, PMC_FR: 0.0, VOL_N: 282.4, SPN_P: 33.9, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 7.62, aTemperature: 24.91, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6540: Time: 121688, PMC_FR: 0.0, VOL_N: 283.4, SPN_P: 34.4, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.09, aTemperature: 24.95, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6560: Time: 120771, PMC_FR: 0.0, VOL_N: 284.5, SPN_P: 33.8, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.19, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6580: Time: 122467, PMC_FR: 0.0, VOL_N: 285.5, SPN_P: 33.7, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 7.62, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 24.00
+, PEL_FR: 0.0, pelvic: 34.6, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6600: Time: 121550, PMC_FR: 0.0, VOL_N: 286.6, SPN_P: 34.5, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 7.75, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6620: Time: 123246, PMC_FR: 0.0, VOL_N: 287.6, SPN_P: 35.3, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.56, aTemperature: 24.92, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6640: Time: 122329, PMC_FR: 0.0, VOL_N: 288.7, SPN_P: 34.0, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 7.75, aTemperature: 24.96, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6660: Time: 124025, PMC_FR: 0.0, VOL_N: 289.7, SPN_P: 35.0, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 8.13, aTemperature: 24.85, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6680: Time: 123108, PMC_FR: 0.0, VOL_N: 290.8, SPN_P: 35.5, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.22, aTemperature: 24.87, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6700: Time: 124804, PMC_FR: 0.0, VOL_N: 291.8, SPN_P: 35.3, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 8.31, aTemperature: 24.93, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6720: Time: 123887, PMC_FR: 0.0, VOL_N: 292.9, SPN_P: 36.5, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.63, aTemperature: 24.83, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6740: Time: 125583, PMC_FR: 0.0, VOL_N: 293.9, SPN_P: 36.0, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 9.16, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6760: Time: 124666, PMC_FR: 0.0, VOL_N: 295.0, SPN_P: 36.4, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 9.16, aTemperature: 24.97, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6780: Time: 126362, PMC_FR: 0.0, VOL_N: 296.0, SPN_P: 37.3, Air Flow: 1.19, Analog Rate: 400 L/min, Water Flow: 9.16, aTemperature: 24.94, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6800: Time: 125445, PMC_FR: 0.0, VOL_N: 297.1, SPN_P: 36.5, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 9.16, aTemperature: 24.89, aSignalingFlags: 32, Detrusor Pressure: 29.00
+, PEL_FR: 0.0, pelvic: 42.5, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6820: Time: 127141, PMC_FR: 0.0, VOL_N: 298.1, SPN_P: 38.8, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 9.03, aTemperature: 24.87, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6840: Time: 126224, PMC_FR: 0.0, VOL_N: 299.2, SPN_P: 36.0, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 8.81, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Row: 6860: Time: 127920, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.9, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 8.72, aTemperature: 24.90, aSignalingFlags: 32, Detrusor Pressure: 28.00
+, PEL_FR: 0.0, pelvic: 40.8, dTime (ms): 779, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 6880: Time: 126858, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.0, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 0.03, aTemperature: 25.12, aSignalingFlags: 32, Detrusor Pressure: 25.00
+, PEL_FR: 0.0, pelvic: 36.1, dTime (ms): 634, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 6900: Time: 128554, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.0, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 0.03, aTemperature: 25.31, aSignalingFlags: 32, Detrusor Pressure: 23.00
+, PEL_FR: 0.0, pelvic: 33.2, dTime (ms): 634, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 6920: Time: 127492, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.4, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 0.00, aTemperature: 25.41, aSignalingFlags: 32, Detrusor Pressure: 20.00
+, PEL_FR: 0.0, pelvic: 29.2, dTime (ms): 634, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 6940: Time: 129188, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.2, Air Flow: 1.32, Analog Rate: 420 L/min, Water Flow: 0.03, aTemperature: 25.58, aSignalingFlags: 32, Detrusor Pressure: 19.00
+, PEL_FR: 0.0, pelvic: 27.9, dTime (ms): 634, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 6960: Time: 128126, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 41.2, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 0.03, aTemperature: 25.61, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 634, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 6980: Time: 129822, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.2, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 0.03, aTemperature: 25.74, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 634, Vol_Calc (ml): 0.0
+Stationary Phase
+Row: 7000: Time: 128760, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.3, Air Flow: 1.31, Analog Rate: 419 L/min, Water Flow: 0.03, aTemperature: 25.83, aSignalingFlags: 32, Detrusor Pressure: 18.00
+, PEL_FR: 0.0, pelvic: 26.6, dTime (ms): 634, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7020: Time: 130357, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.6, Air Flow: 1.24, Analog Rate: 408 L/min, Water Flow: 0.03, aTemperature: 25.84, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7040: Time: 129300, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.7, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 0.03, aTemperature: 25.90, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7060: Time: 130897, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.7, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 25.95, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7080: Time: 129840, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.03, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7100: Time: 131437, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.1, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 0.03, aTemperature: 25.99, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7120: Time: 130380, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.9, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.03, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7140: Time: 131977, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.8, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 0.03, aTemperature: 26.07, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7160: Time: 130920, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.9, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.08, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7180: Time: 132517, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 41.0, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: -0.06, aTemperature: 26.18, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 541, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7200: Time: 131460, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.9, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 0.03, aTemperature: 26.13, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 539, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7220: Time: 133057, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.2, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 0.00, aTemperature: 26.19, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7240: Time: 132000, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.5, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: -0.03, aTemperature: 26.15, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 541, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7260: Time: 133597, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 42.0, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: -0.03, aTemperature: 26.23, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7280: Time: 132540, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 41.3, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: -0.09, aTemperature: 26.24, aSignalingFlags: 32, Detrusor Pressure: 17.00
+, PEL_FR: 0.0, pelvic: 25.3, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7300: Time: 134137, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 42.1, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: -0.06, aTemperature: 26.26, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7320: Time: 133080, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.4, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: -0.03, aTemperature: 26.26, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7340: Time: 134677, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 42.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.13, aTemperature: 26.27, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 539, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7360: Time: 133620, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.00, aTemperature: 26.31, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7380: Time: 135217, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 41.6, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: -0.03, aTemperature: 26.36, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 541, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7400: Time: 134160, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.1, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.31, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 539, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7420: Time: 135757, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.4, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 0.03, aTemperature: 26.31, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7440: Time: 134700, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.33, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7460: Time: 136297, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.33, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7480: Time: 135240, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.0, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 0.03, aTemperature: 26.35, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7500: Time: 136837, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.9, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.41, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7520: Time: 135780, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.42, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7540: Time: 137377, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.6, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.49, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7560: Time: 136320, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.4, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.41, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7580: Time: 137917, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.5, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.49, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7600: Time: 136860, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.5, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.49, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7620: Time: 138457, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 36.9, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.41, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7640: Time: 137400, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.49, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7660: Time: 138997, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 36.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.55, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7680: Time: 137940, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.52, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7700: Time: 139537, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.7, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.53, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7720: Time: 138480, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.4, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.51, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7740: Time: 140077, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 34.5, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.58, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7760: Time: 139020, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.0, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.50, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7780: Time: 140617, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 33.9, Air Flow: 1.23, Analog Rate: 406 L/min, Water Flow: 0.03, aTemperature: 26.53, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7800: Time: 139560, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.59, aSignalingFlags: 32, Detrusor Pressure: 16.00
+, PEL_FR: 0.0, pelvic: 24.0, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7820: Time: 141157, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.3, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.58, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7840: Time: 140100, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.4, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.61, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7860: Time: 141697, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 36.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.63, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7880: Time: 140640, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.7, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.67, aSignalingFlags: 32, Detrusor Pressure: 15.00
+, PEL_FR: 0.0, pelvic: 22.7, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7900: Time: 142237, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.3, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.68, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7920: Time: 141180, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.3, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.69, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7940: Time: 142777, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.5, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.59, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7960: Time: 141720, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.5, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.66, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 7980: Time: 143317, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.7, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.65, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8000: Time: 142260, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.8, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.65, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8020: Time: 143857, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 36.2, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.69, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8040: Time: 142800, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.9, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.73, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8060: Time: 144397, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.9, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 0.03, aTemperature: 26.69, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8080: Time: 143340, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 40.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.76, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8100: Time: 144937, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.9, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.75, aSignalingFlags: 32, Detrusor Pressure: 14.00
+, PEL_FR: 0.0, pelvic: 21.5, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8120: Time: 143880, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 39.1, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.79, aSignalingFlags: 32, Detrusor Pressure: 13.00
+, PEL_FR: 0.0, pelvic: 20.1, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8140: Time: 145477, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 35.9, Air Flow: 1.22, Analog Rate: 405 L/min, Water Flow: 0.03, aTemperature: 26.73, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8160: Time: 144420, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.75, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8180: Time: 146017, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.75, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8200: Time: 144960, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.7, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.74, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8220: Time: 146557, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 37.7, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.80, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8240: Time: 145500, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.0, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.82, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8260: Time: 147097, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.9, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.82, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8280: Time: 146040, PMC_FR: 0.0, VOL_N: 300.0, SPN_P: 38.2, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.82, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8300: Time: 147637, PMC_FR: 0.0, VOL_N: 291.6, SPN_P: 32.9, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.81, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 540, Vol_Calc (ml): 0.0
+Voiding Phase
+Row: 8320: Time: 147239, PMC_FR: 0.0, VOL_N: 281.1, SPN_P: 36.3, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.82, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1194, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8340: Time: 148956, PMC_FR: 0.0, VOL_N: 270.6, SPN_P: 32.0, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.86, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1319, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8360: Time: 148610, PMC_FR: 0.0, VOL_N: 260.1, SPN_P: 30.7, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 0.03, aTemperature: 26.83, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1371, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8380: Time: 150345, PMC_FR: 0.0, VOL_N: 249.6, SPN_P: 30.2, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.85, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1389, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8400: Time: 150007, PMC_FR: 0.0, VOL_N: 239.1, SPN_P: 29.4, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 0.03, aTemperature: 26.87, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1397, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8420: Time: 151753, PMC_FR: 0.0, VOL_N: 228.6, SPN_P: 23.5, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.84, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1408, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8440: Time: 151518, PMC_FR: 0.0, VOL_N: 218.0, SPN_P: 26.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 26.85, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1511, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8460: Time: 153203, PMC_FR: 0.0, VOL_N: 207.5, SPN_P: 20.2, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.95, aSignalingFlags: 32, Detrusor Pressure: 12.00
+, PEL_FR: 0.0, pelvic: 18.8, dTime (ms): 1450, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8480: Time: 153107, PMC_FR: 0.0, VOL_N: 197.0, SPN_P: 19.8, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.97, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 1589, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8500: Time: 154801, PMC_FR: 0.0, VOL_N: 186.5, SPN_P: 18.3, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 0.03, aTemperature: 26.95, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 1598, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8520: Time: 154750, PMC_FR: 0.0, VOL_N: 176.0, SPN_P: 18.1, Air Flow: 1.21, Analog Rate: 403 L/min, Water Flow: 0.03, aTemperature: 26.99, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 1643, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8540: Time: 156448, PMC_FR: 0.0, VOL_N: 165.5, SPN_P: 11.5, Air Flow: 1.21, Analog Rate: 402 L/min, Water Flow: 0.03, aTemperature: 26.94, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 1647, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8560: Time: 156679, PMC_FR: 0.0, VOL_N: 155.0, SPN_P: 15.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 27.00, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 1929, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8580: Time: 158176, PMC_FR: 0.0, VOL_N: 144.5, SPN_P: 8.8, Air Flow: 1.22, Analog Rate: 404 L/min, Water Flow: 0.03, aTemperature: 27.07, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 1728, Vol_Calc (ml): 0.5
+Voiding Phase
+Row: 8600: Time: 158808, PMC_FR: 0.0, VOL_N: 134.0, SPN_P: 7.4, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 0.03, aTemperature: 27.08, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 2129, Vol_Calc (ml): 1.0
+Voiding Phase
+Row: 8620: Time: 160449, PMC_FR: 0.0, VOL_N: 123.5, SPN_P: 8.1, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 0.03, aTemperature: 27.07, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 2273, Vol_Calc (ml): 1.0
+Voiding Phase
+Row: 8640: Time: 161005, PMC_FR: 0.0, VOL_N: 113.0, SPN_P: 6.8, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 0.03, aTemperature: 27.10, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 2197, Vol_Calc (ml): 1.0
+Voiding Phase
+Row: 8660: Time: 162797, PMC_FR: 0.0, VOL_N: 102.4, SPN_P: 6.2, Air Flow: 1.24, Analog Rate: 407 L/min, Water Flow: 0.03, aTemperature: 27.11, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 2348, Vol_Calc (ml): 1.0
+Voiding Phase
+Row: 8680: Time: 163448, PMC_FR: 0.0, VOL_N: 91.9, SPN_P: 4.6, Air Flow: 1.25, Analog Rate: 410 L/min, Water Flow: 0.03, aTemperature: 27.13, aSignalingFlags: 32, Detrusor Pressure: 11.00
+, PEL_FR: 0.0, pelvic: 17.5, dTime (ms): 2443, Vol_Calc (ml): 1.0
+Voiding Phase
+Row: 8700: Time: 165545, PMC_FR: 0.0, VOL_N: 81.4, SPN_P: 4.6, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 0.03, aTemperature: 27.15, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 2748, Vol_Calc (ml): 1.0
+Voiding Phase
+Row: 8720: Time: 166189, PMC_FR: 0.0, VOL_N: 70.9, SPN_P: 0.0, Air Flow: 1.25, Analog Rate: 409 L/min, Water Flow: 0.03, aTemperature: 27.20, aSignalingFlags: 32, Detrusor Pressure: 10.00
+, PEL_FR: 0.0, pelvic: 16.1, dTime (ms): 2741, Vol_Calc (ml): 1.0
+Voiding Phase
